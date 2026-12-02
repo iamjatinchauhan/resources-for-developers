@@ -604,6 +604,7 @@ Website|Info
 **[Hadron](https://hadron.app/)**|Environment for designers and developers who work together towards the same goal, moving ideas forward and learning from each other along the way.
 **[Invision App](https://www.invisionapp.com/studio)**|World’s most powerful screen design tool.
 **[Justinmind](https://www.justinmind.com/)**|Easily design fully-interactive prototypes.
+**[Kite](https://kite.new)**|Design canvas your team and AI agents share. Agents connect over MCP and draw editable layers; copy frames as HTML, React or Tailwind. Free plan.
 **[Kodeshot](https://www.kodeshot.net/)**|Convert your source code into nice pictures for your articles, tweets, messages, posts.
 **[Lucidchart](https://www.lucidchart.com/)**|Where seeing becomes doing. Intelligent diagramming application that brings teams together to make better decisions and build the future.
 **[Miro](https://miro.com/)**|Whiteboard that can be used for research, ideation, building customer journeys and user story maps, wireframing and a range of other collaborative activities.
