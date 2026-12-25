@@ -858,6 +858,7 @@ Website|Info
 **[Namelix](https://namelix.com/)**|Generate a short, brandable business name using artificial intelligence.
 **[Neumorphism](https://neumorphism.io/)**|Generate Soft-UI CSS code.
 **[Nibbler](http://nibbler.silktide.com/en_US)**|Website testing tool for 10 key areas including accessibility, SEO, social media and technology.
+**[Prism](https://thamaraiselvans2005.github.io/prism/)**|Compare fixed and wrapping checkout buttons across five languages and larger text sizes.
 **[Public APIs](https://public-apis.xyz/)**|Collection of open APIs (movies, weather, food, news, and more) for development.
 **[Random User Generator](https://randomuser.me/)**|Generate random user data, including photos.
 **[Screen Size Map](https://www.screensizemap.com/)**|An interactive map of popular screen sizes showing the responsive and adaptive device landscape.
